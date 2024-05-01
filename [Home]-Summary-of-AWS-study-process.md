@@ -45,7 +45,7 @@ Welcome to the 2024-AWS-study wiki!
 
 
 ## 스터디 규칙
-- 진행 과정 기록 : [Summary of AWS study process](https://github.com/seonae-j/2024-AWS-study/wiki/Summary-of-AWS-study-process)
+- 진행 과정 기록 : [Summary of AWS study process](https://github.com/seonae-j/2024-AWS-study/wiki/[Home] Summary of AWS study process)
 
 ## 기타 유의사항
 - 최소 3개월 이상 진행 예정
